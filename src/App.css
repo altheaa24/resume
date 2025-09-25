@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, 'Times New Roman';
+}
+
+body {
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sidebar {
+  width: 30%;
+  background: #1d4c72;
+  color: white;
+}
+
+.sidebar h1,
+h2,
+p,
+ul {
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 20px;
+}
+
+.sidebar h2 {
+  background-color: #163d5b;
+  color: white;
+  padding: 6px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.main {
+  width: 70%;
+  background: #fff;
+  padding: 20px;
+}
+
+.main p {
+  color: black;
+  text-align: left;
+}
+
+.main h2 {
+  color: #1d4d72;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  margin: 30px auto 10px;
+}
+
+
+.name-title h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+}
+
+.name-title p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.educationRight {
+  text-align: center;
+}
+
+.education h2,
+
+.experience h2 {
+  margin: 20px 0;
+  font-size: 20px;
+  border-top: 2px solid #d5d6d6;
+  border-bottom: 2px solid #d5d6d6;
+  padding: 5px 0;
+  letter-spacing: 1px;
+}
+
+.contact,
+.skills,
+.education,
+.experience {
+  margin-bottom: 20px;
+}
+
+.skills li {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.job-entry {
+  display: flex;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.job-year {
+  width: 120px;
+  font-weight: bold;
+  color: #444;
+  text-align: left;
+}
+
+.job-info {
+  flex: 1;
+  text-align: center;
+  margin: 0 auto;
+  width: 80%;
+  text-align: left;
+}
+
+.company {
+  font-style: italic;
+  font-size: 20px;
+  margin-bottom: 5px;
+  text-align: left;
+  text-align-last: left ;
+}
+
+.job-info ul {
+  margin-left: 20px;
+  font-size: 20px;
+}
